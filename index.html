@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anusha Jatoth | Web Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/" />
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Unbounded:wght@200..900&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Files -->
+    <link href="css/all.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+
+    <!-- Color Switcher - Only Demo -->
+    <link rel="stylesheet" type="text/css" href="css/colorswitcher.css" />
+    <!-- CSS Skin File -->
+    <link
+      id="dynamic-theme"
+      rel="stylesheet"
+      href="css/skins/multicolors.css"
+    />
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
+  </head>
+
+  <body class="dark">
+    <!-- Chat Wrapper Starts -->
+    <main class="chat-wrapper" id="chat-wrapper">
+      <section class="chat-container" id="chat-container">
+        <div class="chat-area-content">
+          <!-- Intro Screen Starts -->
+          
+          <div id="intro-screen" class="intro-screen">
+            <div class="intro-content">
+              <!-- Hello Text Starts -->
+              <div class="hello">
+                <span> Hello! </span>
+              </div>
+              <!-- Hello Text Ends -->
+              <!-- Intro Texts Starts -->
+              <div class="intro-text">
+                <h1>I'm <span>Anusha,</span></h1>
+                <h2>Web Developer</h2>
+              </div>
+              <!-- Intro Texts Ends -->
+              <!-- Intro Content Starts -->
+              <div class="intro-bottom-content">
+                <!-- Quote Starts -->
+                <div class="quote">
+                  <p>
+                    Anusha brings ideas to life through clean code and creative
+                    thinking, transforming business challenges into powerful web
+                    solutions.
+                  </p>
+                  <span> Web Developer | UI/UX Enthusiast </span>
+                </div>
+                <!-- Quote Ends -->
+                <!-- Photo Starts -->
+                <div class="image-container">
+                  <img
+                    id="intro-image"
+                    src="img/anusha.webp"
+                    alt="Anusha Jatoth"
+                    class="intro-image"
+                  />
+                  <div class="rounded-animation"></div>
+                </div>
+                <!-- Photo Ends -->
+                <!-- Call To Actions Starts -->
+                <div id="intro-options-target" class="intro-options">
+                  <button class="btn btn-primary" data-action="about">
+                    <span class="button-content">
+                      <span>More About Me</span>
+                    </span>
+                  </button>
+                  <button
+                    class="btn btn-primary btn-secondary"
+                    data-action="portfolio"
+                  >
+                    <span class="button-content">
+                      <span>See My Work</span>
+                    </span>
+                  </button>
+                </div>
+                <!-- Call To Actions Ends -->
+              </div>
+              <!-- Intro Content Ends -->
+            </div>
+          </div>
+          <!-- Intro Screen Ends -->
+
+          <!-- Chat Window Starts -->
+          <div id="chat-window" class="chat-window">
+            <!-- Chat Avatar Starts -->
+            <img
+              src="img/chat-avatar.webp"
+              id="chat-avatar"
+              class="chat-avatar-image"
+              alt="Anusha Jatoth"
+            />
+            <!-- Chat Avatar Ends -->
+          </div>
+          <!-- Chat Window Ends -->
+
+          <!-- Chat Input Starts -->
+          <footer id="chat-footer" class="chat-footer">
+            <div id="input-nav-wrapper" class="input-nav-wrapper">
+              <!-- Chat Form Starts -->
+              <div class="input-area-visual">
+                <button class="btn-menu-toggle" id="btn-menu-toggle">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+                <input
+                  type="text"
+                  id="chat-input"
+                  placeholder="Try about, skills, or projects..."
+                />
+                <button class="send-btn" id="send-button" disabled>
+                  <i class="fa-solid fa-arrow-up"></i>
+                </button>
+              </div>
+              <!-- Chat Form Ends -->
+              <!-- Footer Navigation Starts -->
+              <div id="primary-nav" class="primary-nav">
+                <div class="nav-links-container">
+                  <!-- <button class="btn btn-primary-nav" data-flow="home">
+                    <i class="fa-solid fa-home"></i>Home
+                  </button> -->
+                  <button class="btn btn-primary-nav" data-flow="about">
+                    <i class="fa-solid fa-file-lines"></i>About Me
+                  </button>
+                  <button class="btn btn-primary-nav" data-flow="skills">
+                    <i class="fa-solid fa-gear"></i>Skills
+                  </button>
+                  <button class="btn btn-primary-nav" data-flow="projects">
+                    <i class="fa-solid fa-layer-group"></i>Projects
+                  </button>
+                  <button class="btn btn-primary-nav" data-flow="contact">
+                    <i class="fa-solid fa-envelope"></i>Contact
+                  </button>
+                </div>
+              </div>
+              <!-- Footer Navigation Ends -->
+            </div>
+            <!-- Footer Bottom Text Starts -->
+            <p id="chat-footer-text">
+              <i class="fa-regular fa-comment-dots"></i> You can ask me about :
+              birthdate · cv · education · experience
+            </p>
+            <!-- Footer Bottom Text Ends -->
+          </footer>
+          <!-- Chat Input Ends -->
+        </div>
+      </section>
+    </main>
+    <!-- Chat Wrapper Ends -->
+
+    <!-- Sections Starts -->
+    <div class="sections">
+      <!-- About Section Starts -->
+      <div
+        id="flow-about"
+        class="generic-flow"
+        data-flow-id="about"
+        data-triggers="about, about me, about you, who are you, profile, bio, biography, introduction, who, you, me"
+      >
+        <!-- Content Starts -->
+        <p>
+          I'm a Full Stack Web Developer passionate about building clean,
+          responsive interfaces and scalable web applications. With expertise in
+          PHP, CodeIgniter, React.js, and MySQL, I enjoy transforming complex
+          business requirements into intuitive digital experiences through clean
+          code, creative problem-solving, and continuous learning.
+        </p>
+        <div class="list-with-icons">
+          <span
+            ><i class="fa-regular fa-star"></i>3+ Years in Web Development</span
+          >
+          <span><i class="fa-solid fa-code"></i>Web Development Expertise</span>
+          <span
+            ><i class="fa-regular fa-face-grin-wide"></i>Earned client trust and
+            satisfaction through quality work, timely delivery, and reliable web
+            solutions.</span
+          >
+          <span
+            ><i class="fa-regular fa-calendar-check"></i>Available for
+            Opportunities</span
+          >
+          <span
+            ><i class="fa-regular fa-map"></i>Based in Hyderabad, India</span
+          >
+        </div>
+        <!-- Content Ends -->
+        <!-- Buttons Starts -->
+        <ul class="options">
+          <li data-action="skills">View My Skills</li>
+          <li data-action="projects" data-class="btn-secondary">
+            View My Projects
+          </li>
+        </ul>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- About Section Ends -->
+
+      <!-- Skills Section Starts -->
+      <div
+        id="flow-skills"
+        class="generic-flow"
+        data-flow-id="skills"
+        data-triggers="skills, technologies, stack, tech, tools, what can you do, capabilities, show me your skills, services, what are you good at"
+      >
+        <!-- Content Starts -->
+        <p>
+          The tools and technologies I use to build
+          <strong
+            >modern, responsive, and high-quality web applications.</strong
+          >
+        </p>
+        <!-- Single Category of Skills Starts -->
+        <h2 class="category-skills">
+          <i class="fa-solid fa-laptop"></i>Frontend
+        </h2>
+        <ul class="list-skills">
+          <li>HTML<span class="stars" data-rating="5"></span></li>
+          <li>JavaScript (ES6+)<span class="stars" data-rating="3"></span></li>
+          <li>CSS<span class="stars" data-rating="4"></span></li>
+          <li>Bootstrap<span class="stars" data-rating="5"></span></li>
+          <li>
+            Responsive Web Design<span class="stars" data-rating="5"></span>
+          </li>
+          <li>
+            Figma to HTML Implementation<span
+              class="stars"
+              data-rating="5"
+            ></span>
+          </li>
+        </ul>
+        <!-- Single Category of Skills Ends -->
+        <!-- Single Category of Skills Starts -->
+        <h2 class="category-skills">
+          <i class="fa-solid fa-server"></i>Backend
+        </h2>
+        <ul class="list-skills">
+          <li>PHP<span class="stars" data-rating="5"></span></li>
+          <li>CodeIgniter (MVC)<span class="stars" data-rating="4"></span></li>
+          <li>
+            RESTful API Integration<span class="stars" data-rating="5"></span>
+          </li>
+          <li>JSON Data Handling<span class="stars" data-rating="5"></span></li>
+          <li>
+            Server-Side Validation<span class="stars" data-rating="5"></span>
+          </li>
+          <li>CRUD Operations<span class="stars" data-rating="5"></span></li>
+        </ul>
+        <!-- Single Category of Skills Ends -->
+        <!-- Single Category of Skills Starts -->
+        <h2 class="category-skills">
+          <i class="fa-solid fa-database"></i>Database
+        </h2>
+        <ul class="list-skills">
+          <li>MySQL<span class="stars" data-rating="5"></span></li>
+          <li>
+            Database Schema Design<span class="stars" data-rating="4"></span>
+          </li>
+          <li>phpMyAdmin<span class="stars" data-rating="4"></span></li>
+        </ul>
+        <!-- Single Category of Skills Ends -->
+        <!-- Single Category of Skills Starts -->
+        <h2 class="category-skills">
+          <i class="fa-solid fa-tools"></i>Development Tools
+        </h2>
+        <ul class="list-skills">
+          <li>Git<span class="stars" data-rating="5"></span></li>
+          <li>GitHub<span class="stars" data-rating="4"></span></li>
+          <li>VS Code<span class="stars" data-rating="4"></span></li>
+          <li>Github Copilot<span class="stars" data-rating="4"></span></li>
+          <li>Claude Code<span class="stars" data-rating="4"></span></li>
+          <li>ChatGPT<span class="stars" data-rating="4"></span></li>
+        </ul>
+        <!-- Single Category of Skills Ends -->
+        <!-- Content Ends -->
+        <!-- Buttons Starts -->
+        <ul class="options">
+          <li data-action="projects">View My Projects</li>
+          <li data-link="anusha-cv.pdf" data-class="btn-secondary">
+            Download CV
+          </li>
+        </ul>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- Skills Section Ends -->
+
+      <!-- Projects Section Starts -->
+      <div
+        id="flow-projects"
+        data-triggers="projects, portfolio, work, examples, case studies, show me, builds, apps, websites, creations, show me your work"
+      >
+        <!-- Intro Starts -->
+        <p class="intro">
+          Ready to see what I can create? Explore my latest projects and discover the ideas, skills, and creativity behind my work. Click <strong>Show Next Project</strong> and let's dive in!
+        </p>
+        <!-- Intro Ends -->
+        <!-- Projects Data Starts -->
+        <div class="projects-data">
+          <!-- Single Project Starts -->
+          <div
+            class="project-item"
+            data-title="Static Website"
+            data-link="https://emobomo.com/"
+            data-image="img/projects/emobomo_static_1.webp"
+            data-media="gallery"
+          >
+            <p class="summary">
+              Clean, responsive static websites designed to showcase businesses, services, and brand identities with modern layouts.
+            </p>
+            <div class="gallery-urls">
+              <img src="img/projects/emobomo_static_1.webp" alt="Emobomo Static Website" />
+              <img src="img/projects/emobomo_static_2.webp" alt="Emobomo Static Website" />
+              <img src="img/projects/emobomo_static_3.webp" alt="Emobomo Static Website" />
+            </div>
+          </div>
+          <!-- Single Project Ends -->
+          <!-- Single Project Starts -->
+          <div
+            class="project-item"
+            data-title="Dynamic Website"
+            data-link="https://techniconservices.com/"
+            data-image="img/projects/dynamic_technicon_1.webp"
+            data-media="gallery"
+          >
+            <p class="summary">
+              Feature-rich dynamic websites with interactive functionality, database integration, and easy-to-manage content.
+            </p>
+            <div class="gallery-urls">
+              <img src="img/projects/dynamic_technicon_1.webp" alt="Dynamic Website" />
+              <img src="img/projects/dynamic_technicon_2.webp" alt="Dynamic Website" />
+              <img src="img/projects/dynamic_technicon_3.webp" alt="Dynamic Website" />
+              <img src="img/projects/dynamic_technicon_4.webp" alt="Dynamic Website" />
+            </div>
+          </div>
+          <!-- Single Project Ends -->
+          <!-- Single Project Starts -->
+          <div
+            class="project-item"
+            data-title="Landing Page"
+            data-link="https://www.oscanelevators.com/landingpage/"
+            data-image="img/projects/landing-oscan-1.webp"
+            data-media="gallery"
+          >
+            <p class="summary">
+              Modern, conversion-focused landing pages designed to capture attention and turn visitors into potential customers.
+            </p>
+            <div class="gallery-urls">
+              <img src="img/projects/landing-oscan-1.webp" alt="Landing Page" />
+              <img src="img/projects/landing-oscan-2.webp" alt="Landing Page" />
+              <img src="img/projects/landing-oscan-3.webp" alt="Landing Page" />
+            </div>
+          </div>
+          <!-- Single Project Ends -->
+          <!-- Single Project Starts -->
+          <div
+            class="project-item"
+            data-title="E-commerce Website"
+            data-link="https://www.sivaramareddysweet.com/"
+            data-image="img/projects/srr-ecommerce-1.webp"
+            data-media="gallery"
+          >
+            <p class="summary">
+              A launch video presenting the product vision, core features, and
+              the experience delivered to users.
+            </p>
+            <div class="gallery-urls">
+              <img src="img/projects/srr-ecommerce-1.webp" alt="E-commerce Website" />
+              <img src="img/projects/srr-ecommerce-2.webp" alt="E-commerce Website" />
+              <img src="img/projects/srr-ecommerce-3.webp" alt="E-commerce Website" />
+            </div>
+          </div>
+          <!-- Single Project Ends -->
+        </div>
+        <!-- Projects Data Ends -->
+        <!-- Buttons Starts -->
+        <div class="project-buttons">
+          <!-- Repeating Button In Each Project Starts -->
+          <ul class="global">
+            <li data-action="contact" data-class="btn-secondary">
+              Contact Me
+            </li>
+          </ul>
+          <!-- Repeating Button In Each Project Ends -->
+          <!-- Final Buttons Starts -->
+          <ul class="final">
+            <li data-action="contact">Contact Me</li>
+            <li data-link="anusha-cv.pdf" data-class="btn-secondary">
+            Download CV
+          </li>
+          </ul>
+          <!-- Final Buttons Starts -->
+        </div>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- Projects Section Ends -->
+
+      <!-- Contact Section Starts -->
+      <div
+        id="flow-contact"
+        data-triggers="contact, touch, reach, message, hire, email, message, reach, call"
+      >
+        <!-- Intro Starts -->
+        <p class="intro">
+          Have a project in mind or an exciting idea to bring to life? I'm always happy to <strong>connect, collaborate, and explore new opportunities</strong>. Let's create something amazing together!
+        </p>
+        <!-- Intro Ends -->
+        <!-- Direct Contact Items Starts -->
+        <div class="direct-contact">
+          <div
+            class="contact-row"
+            data-label="Email :"
+            data-icon="fa-regular fa-envelope-open"
+          >
+            anushajototh@gmail.com
+          </div>
+          <div
+            class="contact-row"
+            data-label="Phone :"
+            data-icon="fa-brands fa-whatsapp"
+          >
+            +91 9849665238
+          </div>
+        </div>
+        <!-- Direct Contact Items Ends -->
+        <!-- Social Profiles Starts -->
+        <div class="social-links">
+          <div
+            class="social-item"
+            data-icon="fa-brands fa-linkedin-in"
+            data-url="https://www.linkedin.com/in/anusha-jatoth-909a01269/"
+            data-class="linkedin"
+          ></div>
+          <div
+            class="social-item"
+            data-icon="fa-brands fa-github"
+            data-url="https://github.com"
+            data-class="github"
+          ></div>
+          <div
+            class="social-item"
+            data-icon="fa-brands fa-whatsapp"
+            data-url="https://wa.me/919849665238"
+            data-class="whatsapp"
+          ></div>
+          <!-- <div
+            class="social-item"
+            data-icon="fa-brands fa-twitter"
+            data-url="https://twitter.com"
+            data-class="twitter"
+          ></div>
+          <div
+            class="social-item"
+            data-icon="fa-brands fa-instagram"
+            data-url="https://instagram.com"
+            data-class="instagram"
+          ></div> -->
+        </div>
+        <!-- Social Profiles Ends -->
+        <!-- Buttons Starts -->
+        <ul class="options">
+          <li data-action="open_contact_form">Send Me a Message</li>
+          <li data-action="projects" data-class="btn-secondary">
+            View Projects
+          </li>
+        </ul>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- Contact Section Ends -->
+
+      <!-- Success Message Starts -->
+      <div class="generic-flow" data-flow-id="msg_success">
+        <!-- Content Starts -->
+        <p><strong>Your message was sent successfully! </strong></p>
+        <p>
+          Rest assured, I'll be in touch with a proper response within 24 hours.
+        </p>
+        <!-- Content Ends -->
+        <!-- Buttons Starts -->
+        <ul class="options">
+          <li data-action="projects">View My Projects</li>
+        </ul>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- Success Message Ends -->
+
+      <!-- Generic Sections Starts -->
+
+      <!-- Greeting Section Starts -->
+      <div
+        class="generic-flow"
+        data-flow-id="hello"
+        data-triggers="hi, hello, hey, greeting, yo"
+      >
+        <!-- Content Starts -->
+        <p>Hi there I'm <strong>Anusha Jatoth !</strong></p>
+        <p>
+          Please use the following commands to learn more about my journey :
+        </p>
+        <p>
+          <strong>about</strong>, <strong>skills</strong>,
+          <strong>projects</strong>,
+          <strong>contact</strong>.
+        </p>
+        <!-- Content Ends -->
+      </div>
+      <!-- Greeting Section Ends -->
+
+      <!-- Age Section Starts -->
+      <div
+        class="generic-flow"
+        data-flow-id="birthdate"
+        data-triggers="birthdate"
+      >
+        <!-- Content Starts -->
+        <p>
+          Born on July 10, 2000, I am a Hyderabad-based Web Developer passionate about building clean, responsive web applications.
+        </p>
+        <!-- Content Ends -->
+        <!-- Buttons Starts -->
+        <ul class="options">
+          <li data-action="about">More About Me</li>
+          <li data-link="anusha-cv.pdf" data-class="btn-secondary">
+            Download CV
+          </li>
+        </ul>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- Age Section Ends -->
+
+      <!-- CV Section Starts -->
+      <div
+        id="flow-cv"
+        class="generic-flow"
+        data-flow-id="cv"
+        data-triggers="cv, curriculum vitae, resume, your cv"
+      >
+        <!-- Content Starts -->
+        <p>
+          Absolutely! Here is my complete <strong>curriculum vitae.</strong>
+        </p>
+        <p>Click the button below to download the PDF file.</p>
+        <!-- Content Ends -->
+        <!-- Buttons Starts -->
+        <ul class="options">
+          <li data-link="anusha-cv.pdf">Download CV</li>
+        </ul>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- CV Section Ends -->
+
+      <!-- Education Section Starts -->
+      <div
+        class="generic-flow"
+        data-flow-id="education"
+        data-triggers="education, university, degrees, studies, academic, graduation, diploma"
+      >
+        <!-- Content Starts -->
+        <p>
+          I graduated with a B.Tech in Electrical and Electronics Engineering from Samskruti College of Engineering and Technology in 2021,
+        </p>
+        <p>
+          You can find more detailed information about my academic journey in my
+          <strong>CV.</strong>
+        </p>
+        <!-- Content Ends -->
+        <!-- Buttons Starts -->
+        <ul class="options">
+          <li data-link="anusha-cv.pdf">Download CV</li>
+          <li data-action="about" data-class="btn-secondary">More About Me</li>
+        </ul>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- Education Section Ends -->
+
+      <!-- Experience Section Starts -->
+      <div
+        class="generic-flow"
+        data-flow-id="experience"
+        data-triggers="experience, career"
+      >
+        <!-- Content Starts -->
+        <p>
+          I have around 3 years of experience as a <strong>Full Stack Web Developer</strong> at <strong>Emobomo Soft Private Limited</strong>, where I worked from December 2023 to September 2026. My primary skills include PHP, CodeIgniter, MySQL, React.js, HTML, CSS, JavaScript, and Bootstrap. I have experience developing responsive websites, building backend functionality, integrating REST APIs, managing databases, and maintaining web applications. I am also a quick learner and interested in learning new technologies.
+        </p>
+        <p>
+          You can find a comprehensive timeline of my entire professional
+          journey by downloading my full CV below.
+        </p>
+        <!-- Content Ends -->
+        <!-- Buttons Starts -->
+        <ul class="options">
+          <li data-link="anusha-cv.pdf">Download CV</li>
+          <li data-action="projects" data-class="btn-secondary">
+            View My Projects
+          </li>
+        </ul>
+        <!-- Buttons Ends -->
+      </div>
+      <!-- Experience Section Ends -->
+
+      <!-- Error Message Starts -->
+      <div class="generic-flow" data-flow-id="error">
+        <!-- Content Starts -->
+        <p>I'm sorry, I didn't quite catch that. Try one of these commands:</p>
+        <p>
+          <strong>about</strong>, <strong>skills</strong>,
+          <strong>projects</strong>,
+          <strong>contact</strong>.
+        </p>
+        <!-- Content Ends -->
+      </div>
+      <!-- Error Message Ends -->
+
+      <!-- Generic Sections Ends -->
+    </div>
+    <!-- Sections Ends -->
+
+    <!-- Vertical Texts Starts -->
+    <div class="vertical-texts-container">
+      <span class="vertical-text vertical-text-left">Anusha Jatoth</span>
+      <span class="vertical-text vertical-text-right"
+        >Web Developer</span
+      >
+    </div>
+    <!-- Vertical Texts Ends -->
+
+    <!-- Page Preloader Starts -->
+    <div id="preloader" class="preloader">
+      <div class="line"></div>
+    </div>
+    <!-- Page Preloader Ends -->
+
+    <!-- Light/Dark Switcher Starts -->
+    <div class="skin">
+      <input checked type="checkbox" class="checkbox" id="checkbox" />
+      <label for="checkbox" class="checkbox-label">
+        <svg
+          class="sun"
+          width="20px"
+          height="20px"
+          stroke-width="1.5"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          color="#000000"
+        >
+          <path
+            d="M12 18C15.3137 18 18 15.3137 18 12C18 8.68629 15.3137 6 12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18Z"
+            stroke="#333"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="M22 12L23 12"
+            stroke="#000000"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="M12 2V1"
+            stroke="#333"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="M12 23V22"
+            stroke="#000000"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="M20 20L19 19"
+            stroke="#000000"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="M20 4L19 5"
+            stroke="#000000"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="M4 20L5 19"
+            stroke="#000000"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="M4 4L5 5"
+            stroke="#000000"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+          <path
+            d="M1 12L2 12"
+            stroke="#000000"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+        </svg>
+        <svg
+          class="moon"
+          width="20px"
+          height="20px"
+          stroke-width="1.5"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          color="#000000"
+        >
+          <path
+            d="M3 11.5066C3 16.7497 7.25034 21 12.4934 21C16.2209 21 19.4466 18.8518 21 15.7259C12.4934 15.7259 8.27411 11.5066 8.27411 3C5.14821 4.55344 3 7.77915 3 11.5066Z"
+            stroke="#f1f5f9"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+        </svg>
+      </label>
+    </div>
+    <!-- Light/Dark Switcher Ends -->
+
+    <!-- Modal Ends -->
+    <div id="master-modal" class="modal-overlay">
+      <div class="modal-container">
+        <span class="modal-close" onclick="closeMasterModal()">&times;</span>
+        <div id="modal-content-area" class="modal-content-area"></div>
+      </div>
+    </div>
+    <!-- Modal Ends -->
+
+    <!-- JS Files -->
+    <script src="js/typewriter.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/contact-form-phone.js"></script>
+
+    <!-- Color Switcher JS File / Only Demo -->
+    <script src="js/colorswitcher.js"></script>
+  </body>
+</html>
